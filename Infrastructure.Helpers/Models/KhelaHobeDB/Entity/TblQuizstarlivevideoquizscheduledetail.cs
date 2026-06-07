@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace Infrastructure.Helpers.Models.KhelaHobeDB.Entity
+{
+    public class TblQuizstarlivevideoquizscheduledetail
+    {
+        public long Id { get; set; }
+        public long? LiveQuizUid { get; set; }
+        public decimal? QuestionId { get; set; }
+        public int? SerialNo { get; set; }
+        public int? QuesAppearingSec { get; set; }
+        public int? OptionShowingDurationSec { get; set; }
+        public DateTime? TimeStamp { get; set; }
+
+        public virtual TblQuizstarlivevideoquizschedule LiveQuizU { get; set; }
+    }
+}
